@@ -8,7 +8,3 @@ A GUI application to represent and visualize the most complex graphs and some of
 - After connecting edges you can run different graph algorithms and find Bridges, Articulation Point.
 - Run BFS and DFS to visualize and it will automatically colors the visited nodes.
 - Yellow nodes represents Articulation Points and Blue edges represent bridges. 
-
-
-# Contribution 
-- This repositoty is open for open source contribution to help this tool becomes more efficient with more features.
